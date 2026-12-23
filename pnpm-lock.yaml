@@ -9,19 +9,19 @@ importers:
   .:
     dependencies:
       '@deepseek-ai/dsh-api-remotes':
-        specifier: '>=0.2.1-alpha.1 <0.3.0'
+        specifier: '>=0.2.1-alpha.1 <0.3.0 || 0.4.0-alpha.1'
         version: 0.2.1-rc.2(@deepseek-ai/cordis@4.0.5)(@deepseek-ai/dsh-scope@0.2.1-rc.2(@deepseek-ai/cordis@4.0.5))
       '@deepseek-ai/dsh-api-session-controller':
-        specifier: '>=0.2.1-alpha.1 <0.3.0'
+        specifier: '>=0.2.1-alpha.1 <0.3.0 || 0.4.0-alpha.1'
         version: 0.2.1-rc.2(22b74ddc86d8cacf462043a3b2fca80e)
       '@deepseek-ai/dsh-client-ui-plugin-manager':
-        specifier: '>=0.2.1-alpha.1 <0.3.0'
+        specifier: '>=0.2.1-alpha.1 <0.3.0 || 0.4.0-alpha.1'
         version: 0.2.1-rc.2(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/dsh-client-ui-renderer':
-        specifier: '>=0.2.1-alpha.1 <0.3.0'
+        specifier: '>=0.2.1-alpha.1 <0.3.0 || 0.4.0-alpha.1'
         version: 0.2.1-rc.2(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/dsh-client-ui-session':
-        specifier: '>=0.2.1-alpha.1 <0.3.0'
+        specifier: '>=0.2.1-alpha.1 <0.3.0 || 0.4.0-alpha.1'
         version: 0.2.1-rc.2(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/dsh-tools':
         specifier: 0.2.1-alpha.1
@@ -30,7 +30,7 @@ importers:
         specifier: 0.2.1-alpha.1
         version: 0.2.1-alpha.1(@deepseek-ai/cordis@4.0.5)
       '@deepseek-ai/schemastery':
-        specifier: '>=3.18.5-alpha.1 <4.0.0'
+        specifier: '>=3.18.5-alpha.1 <4.0.0 || 3.20.2-alpha.1'
         version: 3.18.5-alpha.1
       zod:
         specifier: ^4.0.0

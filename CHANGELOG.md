@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.8 (2026-12-23)
+
+- 插件安装清单新增 DSH 0.4.0-alpha.1、Schemastery 3.20.2-alpha.1，保留原版本范围。
+- The plugin manifest now accepts DSH 0.4.0-alpha.1, Schemastery 3.20.2-alpha.1. Previous version ranges remain in the manifest.
+
 ## 0.3.7 (2026-11-04)
 
 - 浏览器连接配置改为设置页或 Web 状态查询首次需要时读取，不再阻塞插件激活。仅合并并发读取，连接重置及卸载后的旧结果失效；不改变会话迁移、任务领取和完成生命周期。
